@@ -9,13 +9,8 @@ A single-screen Flutter application acting as an AI learning assistant. Users ca
   - Supports **Groq API** calls if an API key is provided.
   - Automatic **Fallback Mock** data if no key is present (safe for demos).
 - **Resource Cards**: Mocked interactions for "Open" and "Watch" actions.
+ to robustly handle API availability.
 
-## 🤖 AI Tools Used
-I used Google Deepmind's agentic coding assistant to accelerate the development process.
-- **Project Structure**: Auto-generated the folder hierarchy (`features`, `services`, `models`).
-- **Boilerplate**: Quickly scaffolded `pubspec.yaml`, `main.dart`, and the `ChangeNotifier` setup.
-- **UI Code**: Generated the complex nested widget tree for `LandingScreen` based on the design description, saving significant manual coding time.
-- **Logic**: Implemented the fallback logic and JSON parsing in `GroqService` to robustly handle API availability.
 
 ## 🚀 How to Run
 
